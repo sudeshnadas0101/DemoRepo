@@ -1,2 +1,2 @@
-This is my Demo Repo.
-Sudeshna
+This is my Demo Repository used for LearningGit.
+Author - Sudeshna Das
